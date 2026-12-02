@@ -1,4 +1,6 @@
 node_modules/
 .env
+1.env
+resetAdminPassword.js
 uploads/*
 !uploads/.gitkeep
